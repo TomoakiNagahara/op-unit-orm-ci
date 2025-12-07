@@ -1,0 +1,35 @@
+<?php
+/**	op-unit-orm-ci:/Records.php
+ *
+ * @created    2025-12-07
+ * @license    Apache-2.0
+ * @package    op-unit-orm
+ * @subpackage ci
+ * @copyright  (C) 2025 Tomoaki Nagahara
+ */
+
+/**	Declare strict type
+ *
+ */
+declare(strict_types=1);
+
+/**	Namespace
+ *
+ */
+namespace OP;
+
+//	...
+require_once(__DIR__.'/CI_Prepare.php');
+
+/* @var $ci \OP\UNIT\CI\CI_Config */
+$ci = OP()->Unit()->CI()->Config();
+
+//	Include sub directory files.
+$name = basename(__FILE__);
+$name = explode('.', $name)[0];
+foreach( glob(__DIR__."/{$name}/*.php") as $path ){
+	require_once($path);
+}
+
+//	...
+return $ci->Get();
