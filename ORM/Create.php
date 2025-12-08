@@ -27,5 +27,5 @@ $method = explode('.', $method)[0];
 //	...
 $message  = 'Minimum';
 $args     = ['t_testcase'];
-$result   = 'Notice: No PDO with this label name has been set: default';
+$result   = 'OP\UNIT\ORM\Record';
 $ci->Set($method, $result, $args, message:$message);
