@@ -31,6 +31,6 @@ $column  = [
 	'null'  => '',
 	'extra' => '',
 ];
-$args    = [$column,''];
+$args    = [$column,[]];
 $result  = 'required';
 $ci->Set($method, $result, $args, message:$message);
