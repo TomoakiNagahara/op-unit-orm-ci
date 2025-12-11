@@ -26,6 +26,6 @@ $method = explode('.', $method)[0];
 
 //	...
 $message  = 'Minimum';
-$args     = [''];
+$args     = ['t_testcase.ai = 1'];
 $result   = 'OP\UNIT\ORM\Record';
 $ci->Set($method, $result, $args, message:$message);
