@@ -25,7 +25,7 @@ $config = [
 ];
 
 //	...
-if(!OP()->Unit()->Database()->Connect($config, 'ORM') ){
+if(!OP()->Unit()->Database()->Connect($config, 'default') ){
 	OP()->Error("Database connection error: {$config['path']}");
 }
 
