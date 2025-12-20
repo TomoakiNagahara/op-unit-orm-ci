@@ -19,13 +19,16 @@ declare(strict_types=1);
 namespace OP;
 
 //	...
+$label = 'ORM';
+
+//	...
 $config = [
 	'driver' => 'sqlite',
 	'path'   => __DIR__.'/ORM.sqlite3',
 ];
 
 //	...
-if(!OP()->Unit()->Database()->Connect($config, 'default') ){
+if(!OP()->Unit()->Database()->Connect($config, $label) ){
 	OP()->Error("Database connection error: {$config['path']}");
 }
 
