@@ -27,5 +27,5 @@ $method = explode('.', $method)[0];
 //	...
 $message  = 'Minimum';
 $args     = [];
-$result   = 'Notice: This form config is already initialized. (form name: 06cb4717b0ccefca776dd7000a51c7da)';
+$result   = 'Notice: This form is 2014. Multi config functionality has been removed. Ex: OP()->Unit()->Instantiate(\'Form\')';
 $ci->Set($method, $result, $args, message:$message);
