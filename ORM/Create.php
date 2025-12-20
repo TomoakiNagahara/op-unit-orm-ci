@@ -28,4 +28,8 @@ $method = explode('.', $method)[0];
 $message  = 'Minimum';
 $args     = ['t_testcase'];
 $result   = 'OP\UNIT\ORM\Record';
-$ci->Set($method, $result, $args, message:$message);
+$prepare  = function(){
+	D(__FILE__);
+	OP()->Unit()->ORM()->Label('ORM');
+};
+$ci->Set($method, $result, $args, message:$message, prepare:$prepare);
